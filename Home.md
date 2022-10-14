@@ -3,6 +3,7 @@ Welcome to the Treasure-Hunt-Red wiki!
 **Connections Diagram**
 
    SEEKER:
+
 Board used: d1 mini (לא הספקתי לשרטט עדיין)
 
 OLED display: scl -> D1
