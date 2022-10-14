@@ -1,6 +1,7 @@
 Welcome to the Treasure-Hunt-Red wiki!
 
 **Connections Diagram**
+
    SEEKER:
 Board used: d1 mini (לא הספקתי לשרטט עדיין)
 
@@ -21,6 +22,7 @@ rgb led: red -> TX (gpio 1)
 rgb led: green -> RX (gpio 3)
 
    TREASURE:
+
 Board used: d1 mini 
 (no connections)
 
