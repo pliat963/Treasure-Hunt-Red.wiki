@@ -1,6 +1,6 @@
 Welcome to the Treasure-Hunt-Red wiki!
 
-### Connections Diagram
+### Wiring Diagram
 
  **HUNTER:**
 
@@ -28,11 +28,14 @@ rgb led: red -> TX (gpio 1)
 
 rgb led: green -> RX (gpio 3)
 
+
 **TREASURE:**
 
 Board used: d1 mini 
 (no connections)
 
+
+***
 
 ### הוראות התקנה/קומפילציה: 
 TODO 
@@ -40,6 +43,8 @@ TODO
 לחבר את הרכיבים לפי הדיאגרמה, ולהשתמש בקוד שמופיע בתיקיה treasure_hunt/hunter
 עבור כל מטמון:
 להשתמש בקוד שמופיע בתיקיה המתאימה
+
+***
 
 ### ניסוי ולידציה
 TODO 
