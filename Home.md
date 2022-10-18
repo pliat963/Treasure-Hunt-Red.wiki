@@ -1,5 +1,5 @@
 
-### Wiring Diagram
+## Wiring Diagram
 
  **HUNTER:**
 
@@ -30,7 +30,7 @@ Equipment:
 
 ***
 
-### הוראות התקנה/קומפילציה: 
+## How to create?
 
 **Hunter**
 
@@ -39,7 +39,7 @@ In order to create another hunter, connect the equipment according to the diagra
 **Treasure**
 
 In order to add or create another treasure, you can either use an ESP8266 - D1 MINI board and the code [here](https://github.com/pliat963/Treasure-Hunt-Red/tree/main/treasure_hunt/treasures/treasure1), or use a phone with hotspot turned on.
-in order to use more than 2 treasures in a game, follow the instructions [here](TODO).
+in order to use more than 2 treasures in a game, follow the instructions [here](https://github.com/pliat963/Treasure-Hunt-Red/wiki/Adding-Treasures).
 
 
 It is also required to update the SECRETS.h file (of the [hunter](https://github.com/pliat963/Treasure-Hunt-Red/tree/main/treasure_hunt/hunter) and the [treasure](https://github.com/pliat963/Treasure-Hunt-Red/tree/main/treasure_hunt/treasures/treasure1)) according to the chosen wifi networks names and passwords.
@@ -47,6 +47,5 @@ It is also required to update the SECRETS.h file (of the [hunter](https://github
 
 ***
 
-### ניסוי ולידציה
-TODO 
-
+## Experiments
+(TODO)
