@@ -1,48 +1,46 @@
-Welcome to the Treasure-Hunt-Red wiki!
 
 ### Wiring Diagram
 
  **HUNTER:**
 
+Equipment:
+
+- Board used: ESP8266 - D1 MINI
+- I2C OLED Display 0.96 inch
+- RGB LED Module
+- Passive Buzzer Module
+- 3 buttons
 
 ![image](https://user-images.githubusercontent.com/43778199/196013406-8ca45671-e184-4125-a8b3-f704c8ff2db0.png)
 
 
 *The OLED display and buttons' icons were taken from https://wokwi.com/
 
-Board used: d1 mini 
 
-OLED display: SCL -> D1
 
-OLED display: SDA -> D2
-
-UP_BTN -> D6 (gpio12)
-
-DOWN_BTN -> D7 (gpio13)
-
-OK_BTN -> D3 (gpio0)
-
-BUZZER ->D5 (gpio14)
-
-rgb led: red -> TX (gpio 1)
-
-rgb led: green -> RX (gpio 3)
 
 
 **TREASURE:**
 
-Board used: d1 mini 
+Equipment:
+
+- Board used: ESP8266 - D1 MINI
 (no connections)
 
 
 ***
 
 ### הוראות התקנה/קומפילציה: 
-TODO 
-עבור המחפש:
-לחבר את הרכיבים לפי הדיאגרמה, ולהשתמש בקוד שמופיע בתיקיה treasure_hunt/hunter
-עבור כל מטמון:
-להשתמש בקוד שמופיע בתיקיה המתאימה
+**Hunter**
+In order to create another hunter, connect the equipment according to the diagram above, and use the code that appears in the folder [hunter](https://github.com/pliat963/Treasure-Hunt-Red/tree/main/treasure_hunt/hunter)
+
+**Treasure**
+In order to add or create another treasure, you can either use an ESP8266 - D1 MINI board and the code [here](https://github.com/pliat963/Treasure-Hunt-Red/tree/main/treasure_hunt/treasures/treasure1), or use a phone with hotspot turned on.
+in order to use more than 2 treasures in a game, follow the instructions [here](TODO).
+
+
+It is also required to update the SECRETS.h file (of the [hunter](https://github.com/pliat963/Treasure-Hunt-Red/tree/main/treasure_hunt/hunter) and the [treasure](https://github.com/pliat963/Treasure-Hunt-Red/tree/main/treasure_hunt/treasures/treasure1)) according to the chosen wifi networks names and passwords.
+
 
 ***
 
